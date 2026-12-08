@@ -78,17 +78,17 @@
 
   // case-study file groups — quick tour, deep dive, and play/demo variants share a slug
   var CS_FILES = {
-    'core-insights': ['core-insights-showcase.html', 'core-insights.dc.html'],
-    'dali-2': ['dali-2-showcase.html', 'dali-2.dc.html'],
-    'smart-lighting': ['smart-lighting-showcase.html', 'smart-lighting.dc.html'],
-    'goals-driven-fintech': ['goals-driven-fintech-showcase.html', 'goals-driven-fintech.html', 'fintech-walkthrough.html'],
-    'aegis-gims': ['aegis-gims-showcase.html', 'aegis-gims.html'],
-    'parlay-gaming': ['parlay-gaming-showcase.html', 'parlay-gaming.html'],
-    'ctoc': ['ctoc-showcase.html', 'ctoc-case-study.dc.html'],
-    'enterprise-ai': ['enterprise-ai-showcase.html', 'enterprise-ai.dc.html'],
-    'partitioning': ['partitioning-showcase.html', 'partitioning.dc.html'],
-    'light-architect': ['light-architect-showcase.html', 'light-architect.html'],
-    'design-system': ['design-system-showcase.html', 'design-system.html']
+    'core-insights': ['core-insights.dc.html'],
+    'dali-2': ['dali-2.dc.html'],
+    'smart-lighting': ['smart-lighting.dc.html'],
+    'goals-driven-fintech': ['goals-driven-fintech.html', 'fintech-walkthrough.html'],
+    'aegis-gims': ['aegis-gims.html'],
+    'parlay-gaming': ['parlay-gaming.html'],
+    'ctoc': ['ctoc-case-study.dc.html'],
+    'enterprise-ai': ['enterprise-ai.dc.html'],
+    'partitioning': ['partitioning.dc.html'],
+    'light-architect': ['light-architect.html'],
+    'design-system': ['design-system.html']
   };
   var FILE_TO_CS = {};
   Object.keys(CS_FILES).forEach(function (slug) {

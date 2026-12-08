@@ -73,77 +73,77 @@
 
   /* ================= PORTFOLIO INDEX =================
      Every entry points at a real page. Reading times are honest estimates
-     (quick tours ≈ 3–5 min, deep dives ≈ 8–12 min). */
+     (case studies ≈ 8–12 min). */
   var P = {
     insights: {
       title: 'CORE Insights', org: 'Cooper Lighting · Signify', thumb: 'previews/thumb-insights.png?v=2',
       blurb: 'A building-analytics platform turning occupancy and energy telemetry into decisions — live dashboards, occupancy floor maps, and heat-map reporting at portfolio scale.',
       tags: ['Enterprise SaaS', 'Data viz', 'IoT'], read: '4 min tour · 10 min deep dive',
       kw: 'enterprise saas b2b dashboard dashboards analytics data visualization heatmap occupancy floor map maps plan building iot sensors telemetry energy facility operations reporting console admin live metrics charts',
-      links: [{ label: 'Quick tour', href: 'core-insights-showcase.html' }, { label: 'Deep dive', href: 'core-insights.dc.html' }]
+      links: [{ label: 'Deep dive', href: 'core-insights.dc.html' }]
     },
     dali: {
       title: 'Lighting Commissioning', org: 'Industry first · Healthcare', thumb: 'previews/thumb-dali.png?v=2',
       blurb: "Commissioning UX for North America's largest hospital lighting install — an industry first, shipped into a regulated healthcare environment.",
       tags: ['Commissioning', 'Healthcare', 'Industry first'], read: '4 min tour · 9 min deep dive',
       kw: 'dali commissioning healthcare hospital regulated lighting controls protocol industry first hardware embedded field tools installer largest install',
-      links: [{ label: 'Quick tour', href: 'dali-2-showcase.html' }, { label: 'Deep dive', href: 'dali-2.dc.html' }]
+      links: [{ label: 'Deep dive', href: 'dali-2.dc.html' }]
     },
     smart: {
       title: 'Smart Lighting App', org: 'Consumer IoT · iOS & Android', thumb: 'previews/thumb-smart.png?v=2',
       blurb: 'A consumer mobile app for connected lighting — onboarding, scenes, and control patterns designed for non-technical households.',
       tags: ['Consumer IoT', 'Mobile'], read: '3 min tour · 8 min deep dive',
       kw: 'mobile app ios android consumer iot onboarding smart home connected lighting scenes control app store',
-      links: [{ label: 'Quick tour', href: 'smart-lighting-showcase.html' }, { label: 'Deep dive', href: 'smart-lighting.dc.html' }]
+      links: [{ label: 'Deep dive', href: 'smart-lighting.dc.html' }]
     },
     fintech: {
       title: 'Goals-Driven Finance', org: 'Fintech · Open Banking', thumb: 'previews/thumb-fintech.png?v=2',
       blurb: 'A goals-first fintech product for regulated open banking — from PRD to a clickable build, produced with an AI-assisted design-to-code workflow.',
       tags: ['Fintech', 'Open banking', 'AI-assisted build'], read: '4 min tour · walkthrough',
       kw: 'fintech finance bank banking open banking payments regulated money goals savings prd ai assisted claude cursor github clickable build walkthrough',
-      links: [{ label: 'Quick tour', href: 'goals-driven-fintech-showcase.html' }, { label: 'Product walkthrough', href: 'fintech-walkthrough.html' }]
+      links: [{ label: 'Product walkthrough', href: 'fintech-walkthrough.html' }]
     },
     gims: {
       title: 'AEGIS GIMS', org: 'Geospatial C2', thumb: 'previews/thumb-gims.png?v=2',
       blurb: 'A filter-first geospatial command interface: the operator defines the ground they own, draw it or type its coordinates, and entry into that ground becomes the alert. Born as a design problem, built as a live interactive common operating picture.',
       tags: ['Geospatial C2', 'Mapping', 'Live prototype'], read: '4 min tour · 10 min deep dive',
       kw: 'geospatial c2 command control map zone filter nai geofence gis cop common operating picture track alert boundary coordinate grid edge offline air-gapped gims aegis',
-      links: [{ label: 'Quick tour', href: 'aegis-gims-showcase.html' }, { label: 'Deep dive', href: 'aegis-gims.html' }]
+      links: [{ label: 'Deep dive', href: 'aegis-gims.html' }]
     },
     parlay: {
       title: 'Parlay Games iGaming', org: 'iGaming · 50+ Games', thumb: 'previews/thumb-parlay.png?v=2',
       blurb: 'Two decades of design for the patent holder in online bingo: 50+ real-money games across Java, Flash, HTML and mobile, brand and logo systems, player sites, localized promotions at production volume, and the HouseEdge operator console.',
       tags: ['iGaming', 'Game design', 'Brand systems'], read: '4 min tour · 10 min deep dive',
       kw: 'igaming gaming casino bingo slots keno gambling betting wager parlay games game art skins sprites logo logos brand identity promotions marketing banners localization multilingual word dragon back office houseedge operator regulated real-money lightwave 3d flash java html5',
-      links: [{ label: 'Quick tour', href: 'parlay-gaming-showcase.html' }, { label: 'Deep dive', href: 'parlay-gaming.html' }]
+      links: [{ label: 'Deep dive', href: 'parlay-gaming.html' }]
     },
     eai: {
       title: 'Application of AI', org: 'Enterprise AI', thumb: 'previews/thumb-ai.png?v=2',
       blurb: 'Designing AI into enterprise product surfaces — where automation earns trust, where humans keep the decision, and how agentic workflows get evidence-first UX.',
       tags: ['Enterprise AI', 'Agentic UX'], read: '4 min tour · 10 min deep dive',
       kw: 'ai artificial intelligence ml agentic llm copilot automation human in the loop trust evidence enterprise machine learning',
-      links: [{ label: 'Quick tour', href: 'enterprise-ai-showcase.html' }, { label: 'Deep dive', href: 'enterprise-ai.dc.html' }]
+      links: [{ label: 'Deep dive', href: 'enterprise-ai.dc.html' }]
     },
     partitioning: {
       title: 'Dynamic Space Partitioning', org: 'Cooper Lighting · Signify · WaveLinx CORE', thumb: 'previews/thumb-partitioning.png?v=2',
       blurb: 'A ballroom splits into eight independently-lit rooms, and merges back, as operable walls open and close — the system modeling moving walls, sub-areas, and devices into one configuration any installer can run.',
       tags: ['Connected Lighting', 'Hospitality & Venues', 'Operable Walls'], read: '4 min tour · 10 min deep dive',
       kw: 'partition partitioning wavelinx hospitality venue ballroom hotel operable wall walls sub-area sub-areas zone zones merge split sensor irtr contact closure floor plan simulator installer commissioning connected lighting cooper',
-      links: [{ label: 'Quick tour', href: 'partitioning-showcase.html' }, { label: 'Deep dive', href: 'partitioning.dc.html' }]
+      links: [{ label: 'Deep dive', href: 'partitioning.dc.html' }]
     },
     la: {
       title: 'Light ARchitect', org: 'AI photometric design · Cooper Lighting', thumb: 'previews/thumb-la.png?v=2',
       blurb: "Cooper Lighting's AI photometric design platform — six years from AR app to satellite-imagery layouts with AI autolayout, a 5,000-file IES library, and three US patents on the interaction models.",
       tags: ['AI Design', 'Geospatial', 'SaaS'], read: '4 min tour · 10 min deep dive',
       kw: 'light architect archi ar autolayout auto-layout ai layout ies photometric footcandle fixture luminaire satellite site plan map maps geospatial spatial gis location patent patents saas cooper lighting design simulation interactive',
-      links: [{ label: 'Quick tour', href: 'light-architect-showcase.html' }, { label: 'Deep dive', href: 'light-architect.html' }, { label: 'Try the mini planner', href: 'homepage-interactive.dc.html#la-stage' }]
+      links: [{ label: 'Deep dive', href: 'light-architect.html' }, { label: 'Try the mini planner', href: 'homepage-interactive.dc.html#la-stage' }]
     },
     ds: {
       title: 'The Design System', org: 'This site, documenting itself', thumb: 'previews/thumb-ds.png?v=2',
       blurb: 'The eleventh case study is the site itself: zero-build architecture, three-tier tokens, an AI-paired build gated by Playwright verification, and two live instruments — a token inspector reading the page and an in-browser proof of the slot math.',
       tags: ['Design Systems', 'Design Engineering', 'AI-Paired'], read: '3 min tour · 9 min deep dive',
       kw: 'design system systems meta this site itself token tokens tier architecture zero build buildless no-build engineering ai paired claude playwright verification receipts colophon process ux trends 2026 wcag accessibility honest',
-      links: [{ label: 'Quick tour', href: 'design-system-showcase.html' }, { label: 'Deep dive', href: 'design-system.html' }, { label: 'Live token inspector', href: 'design-system.html#tokens' }]
+      links: [{ label: 'Deep dive', href: 'design-system.html' }, { label: 'Live token inspector', href: 'design-system.html#tokens' }]
     },
     aegis: {
       title: 'AEGIS Decision Drills', org: 'Playable classification games', thumb: null,
@@ -181,7 +181,7 @@
       reply: 'Command-and-control and situational-awareness work runs through this portfolio: playable decision drills on the homepage (AEGIS / Fusion Watch), and enterprise AI with human-in-the-loop patterns — the thesis that the model brings receipts and you keep the decision.',
       projects: ['gims', 'aegis', 'eai'],
       pills: ['Geospatial maps', 'Systems thinking', 'Data visualization', 'Leadership examples'],
-      tour: { name: 'Command and control tour', steps: [['Start at the homepage', 'homepage-interactive.dc.html'], ['Application of AI', 'enterprise-ai-showcase.html'], ['AEGIS decision drills', 'homepage-interactive.dc.html#ag-stage'], ['Resume (PDF)', 'robert-babiarz-resume.pdf'], ['Contact', 'homepage-interactive.dc.html#contact']] } },
+      tour: { name: 'Command and control tour', steps: [['Start at the homepage', 'homepage-interactive.dc.html'], ['Application of AI', 'enterprise-ai.dc.html'], ['AEGIS decision drills', 'homepage-interactive.dc.html#ag-stage'], ['Resume (PDF)', 'robert-babiarz-resume.pdf'], ['Contact', 'homepage-interactive.dc.html#contact']] } },
     { id: 'gaming', kw: 'igaming gaming casino bingo slots keno gambling betting wager sportsbook parlay game games art skins promotions player retention',
       reply: 'Two decades of regulated iGaming at Parlay Games sit under the newer work: 50+ real-money games, the brands and websites they lived on, promotions at production volume, and the HouseEdge operator console. It is where the high-consequence design habits on this site started.',
       projects: ['parlay', 'smart', 'fintech'],
@@ -227,7 +227,7 @@
       projects: ['eai', 'la', 'gims', 'fintech'],
       pills: ['Command and control work', 'Enterprise SaaS work', 'Interactive prototypes'] },
     { id: 'process', kw: 'process research discovery usability testing methods wireframes artifacts prototype prototypes prototyping interaction how you work',
-      reply: 'Every case study ships in two depths — a quick tour of outcomes and a deep dive with the process, decisions, and discarded alternatives. The newest one documents the process itself: how this site is built with an AI pair, gated by verification.',
+      reply: 'Every case study is a full write-up with the process, decisions, and discarded alternatives, plus a working prototype where one exists. The newest one documents the process itself: how this site is built with an AI pair, gated by verification.',
       projects: ['ds', 'insights'],
       pills: ['Design systems experience', 'Leadership examples', 'Accessibility expertise'] },
     { id: 'patents', kw: 'patent patents invention inventions ip intellectual property',
@@ -365,14 +365,11 @@
     document.body.appendChild(fab);
     els.fab = fab;
     // one resolver for the bottom offset: clear the cookie banner while it is
-    // up, and on narrow screens clear the case-study view switcher pinned to
-    // the bottom centre (re-checked late because .dc pages render it via React)
+    // up
     function fitFab() {
       var need = 18;
       var b = document.getElementById('rb-consent');
       if (b) need = Math.max(need, b.getBoundingClientRect().height + 30);
-      var pill = document.querySelector('.verpill, .cs-verpill');
-      if (pill && window.innerWidth <= 700) need = Math.max(need, 84);
       fab.style.bottom = need + 'px';
     }
     fitFab();
@@ -540,7 +537,7 @@
       a.setAttribute('data-cursor', 'hover');
       a.addEventListener('click', function () {
         track('AI_LINK_CLICKED', { target: l.href, project: p.title });
-        if (/showcase|\.dc\.html/.test(l.href)) track('CASE_STUDY_OPENED', { case_study: p.title });
+        if (/\.dc\.html|aegis-gims\.html|light-architect\.html|parlay-gaming\.html|goals-driven-fintech\.html|design-system\.html/.test(l.href)) track('CASE_STUDY_OPENED', { case_study: p.title });
         if (l.href.indexOf('#contact') !== -1) track('CONTACT_CLICKED', {});
       });
       linkRow.appendChild(a);
