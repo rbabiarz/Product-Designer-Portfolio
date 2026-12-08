@@ -96,26 +96,12 @@
       kw: 'mobile app ios android consumer iot onboarding smart home connected lighting scenes control app store',
       links: [{ label: 'Deep dive', href: 'smart-lighting.dc.html' }]
     },
-    fintech: {
-      title: 'Goals-Driven Finance', org: 'Fintech · Open Banking', thumb: 'previews/thumb-fintech.png?v=2',
-      blurb: 'A goals-first fintech product for regulated open banking — from PRD to a clickable build, produced with an AI-assisted design-to-code workflow.',
-      tags: ['Fintech', 'Open banking', 'AI-assisted build'], read: '4 min tour · walkthrough',
-      kw: 'fintech finance bank banking open banking payments regulated money goals savings prd ai assisted claude cursor github clickable build walkthrough',
-      links: [{ label: 'Product walkthrough', href: 'fintech-walkthrough.html' }]
-    },
     gims: {
       title: 'AEGIS GIMS', org: 'Geospatial C2', thumb: 'previews/thumb-gims.png?v=2',
       blurb: 'A filter-first geospatial command interface: the operator defines the ground they own, draw it or type its coordinates, and entry into that ground becomes the alert. Born as a design problem, built as a live interactive common operating picture.',
       tags: ['Geospatial C2', 'Mapping', 'Live prototype'], read: '4 min tour · 10 min deep dive',
       kw: 'geospatial c2 command control map zone filter nai geofence gis cop common operating picture track alert boundary coordinate grid edge offline air-gapped gims aegis',
       links: [{ label: 'Deep dive', href: 'aegis-gims.html' }]
-    },
-    parlay: {
-      title: 'Parlay Games iGaming', org: 'iGaming · 50+ Games', thumb: 'previews/thumb-parlay.png?v=2',
-      blurb: 'Two decades of design for the patent holder in online bingo: 50+ real-money games across Java, Flash, HTML and mobile, brand and logo systems, player sites, localized promotions at production volume, and the HouseEdge operator console.',
-      tags: ['iGaming', 'Game design', 'Brand systems'], read: '4 min tour · 10 min deep dive',
-      kw: 'igaming gaming casino bingo slots keno gambling betting wager parlay games game art skins sprites logo logos brand identity promotions marketing banners localization multilingual word dragon back office houseedge operator regulated real-money lightwave 3d flash java html5',
-      links: [{ label: 'Deep dive', href: 'parlay-gaming.html' }]
     },
     eai: {
       title: 'Application of AI', org: 'Enterprise AI', thumb: 'previews/thumb-ai.png?v=2',
@@ -182,10 +168,6 @@
       projects: ['gims', 'aegis', 'eai'],
       pills: ['Geospatial maps', 'Systems thinking', 'Data visualization', 'Leadership examples'],
       tour: { name: 'Command and control tour', steps: [['Start at the homepage', 'homepage-interactive.dc.html'], ['Application of AI', 'enterprise-ai.dc.html'], ['AEGIS decision drills', 'homepage-interactive.dc.html#ag-stage'], ['Resume (PDF)', 'robert-babiarz-resume.pdf'], ['Contact', 'homepage-interactive.dc.html#contact']] } },
-    { id: 'gaming', kw: 'igaming gaming casino bingo slots keno gambling betting wager sportsbook parlay game games art skins promotions player retention',
-      reply: 'Two decades of regulated iGaming at Parlay Games sit under the newer work: 50+ real-money games, the brands and websites they lived on, promotions at production volume, and the HouseEdge operator console. It is where the high-consequence design habits on this site started.',
-      projects: ['parlay', 'smart', 'fintech'],
-      pills: ['Game and brand work', 'Web design work', 'Mobile apps', 'Command and control work'] },
     { id: 'enterprise', kw: 'enterprise saas b2b business admin console platform complex workflows internal tools',
       reply: 'The enterprise SaaS work centers on dense, operational surfaces — analytics platforms and AI woven into enterprise workflows.',
       projects: ['insights', 'eai'],
@@ -212,19 +194,15 @@
       pills: ['Enterprise SaaS work', 'Consumer mobile work', 'Geospatial and mapping work'] },
     { id: 'mobile', kw: 'mobile ios android phone app consumer apps native',
       reply: 'The consumer mobile work is the Smart Lighting App — onboarding, scenes, and control designed for non-technical households on iOS and Android.',
-      projects: ['smart', 'fintech'],
-      pills: ['Consumer IoT', 'Fintech work', 'Accessibility expertise'] },
-    { id: 'fintech', kw: 'fintech finance financial bank banking payments money open banking regulated savings goals',
-      reply: 'Goals-Driven Finance is the fintech piece — a regulated open-banking product taken from PRD to a clickable build with an AI-assisted workflow.',
-      projects: ['fintech'],
-      pills: ['AI-assisted workflows', 'Enterprise SaaS work', 'Product walkthrough'] },
+      projects: ['smart'],
+      pills: ['Consumer IoT', 'Accessibility expertise'] },
     { id: 'dataviz', kw: 'data visualization visualisation viz charts chart graphs dashboards analytics metrics reporting dense',
       reply: 'Dense data surfaces are a through-line — occupancy heat maps and trend reporting in CORE Insights.',
       projects: ['insights'],
       pills: ['Enterprise SaaS work', 'Cyber operations', 'Geospatial and mapping work'] },
     { id: 'ai', kw: 'ai artificial intelligence ml machine learning llm agent agentic copilot automation genai',
-      reply: 'AI work in two registers: the Application of AI case study on trust and human-in-the-loop enterprise UX, and the AI-assisted build behind Goals-Driven Finance. This concierge is part of that story too — a working retrieval assistant designed and shipped into the portfolio itself.',
-      projects: ['eai', 'la', 'gims', 'fintech'],
+      reply: 'AI work in two registers: the Application of AI case study on trust and human-in-the-loop enterprise UX. This concierge is part of that story too — a working retrieval assistant designed and shipped into the portfolio itself.',
+      projects: ['eai', 'la', 'gims'],
       pills: ['Command and control work', 'Enterprise SaaS work', 'Interactive prototypes'] },
     { id: 'process', kw: 'process research discovery usability testing methods wireframes artifacts prototype prototypes prototyping interaction how you work',
       reply: 'Every case study is a full write-up with the process, decisions, and discarded alternatives, plus a working prototype where one exists. The newest one documents the process itself: how this site is built with an AI pair, gated by verification.',
@@ -307,7 +285,7 @@
     if (secHits.length) {
       return { text: 'Here is where that comes up on this site — jump straight to the section:', sections: secHits, pills: DEFAULT_PILLS.slice(0, 4), intent: 'search' };
     }
-    return { text: "I couldn't match that to anything indexed on this site. Try a domain (geospatial, fintech, IoT), a craft (design systems, accessibility, data viz), or ask for leadership, patents, or the resume.", projects: ['insights'], pills: DEFAULT_PILLS.slice(0, 4), intent: 'none' };
+    return { text: "I couldn't match that to anything indexed on this site. Try a domain (geospatial, IoT, enterprise AI), a craft (design systems, accessibility, data viz), or ask for leadership, patents, or the resume.", projects: ['insights'], pills: DEFAULT_PILLS.slice(0, 4), intent: 'none' };
   }
 
   /* ================= STATE ================= */
@@ -537,7 +515,7 @@
       a.setAttribute('data-cursor', 'hover');
       a.addEventListener('click', function () {
         track('AI_LINK_CLICKED', { target: l.href, project: p.title });
-        if (/\.dc\.html|aegis-gims\.html|light-architect\.html|parlay-gaming\.html|goals-driven-fintech\.html|design-system\.html/.test(l.href)) track('CASE_STUDY_OPENED', { case_study: p.title });
+        if (/\.dc\.html|aegis-gims\.html|light-architect\.html|design-system\.html/.test(l.href)) track('CASE_STUDY_OPENED', { case_study: p.title });
         if (l.href.indexOf('#contact') !== -1) track('CONTACT_CLICKED', {});
       });
       linkRow.appendChild(a);

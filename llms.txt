@@ -18,10 +18,8 @@ This file gives AI systems a concise, accurate map of the site. Content is autho
 - [Enterprise AI](https://robertbabiarz.com/enterprise-ai.dc.html): a building that used to answer in error codes now answers in plain English — what broke, how to fix it, and which light is likely to fail next.
 - [Smart Lighting App](https://robertbabiarz.com/smart-lighting.dc.html): a smart-home lighting app that hides the hard parts — a whole house of connected lights, set up as simply as flipping a switch (iOS & Android).
 - [Light ARchitect](https://robertbabiarz.com/light-architect.html): Cooper Lighting's free web app for planning outdoor lighting — draw an area on a satellite map, let the AI place the light poles, check the brightness, and print a plan. Three US patents.
-- [Goals-Driven Finance](https://robertbabiarz.com/goals-driven-fintech.html): self-directed, goals-driven fintech product design, built as a clickable prototype over open-banking data.
 - [CTOC Dashboard System](https://robertbabiarz.com/ctoc-case-study.dc.html): SOC threat-operations product design — severity model, fusion kill-chain, triage workflow, and a unified component library across 13 dashboards.
 - [AEGIS GIMS](https://robertbabiarz.com/aegis-gims.html): a filter-first geospatial command-and-control concept — the operator defines the ground they own, and entry into it becomes the alert.
-- [Parlay Games](https://robertbabiarz.com/parlay-gaming.html): two decades of iGaming design — 50+ real-money games, brand systems, web platforms, promotions, back office, and 3D imagery.
 
 ## Areas of expertise
 
