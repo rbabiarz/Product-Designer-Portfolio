@@ -20,7 +20,7 @@ Applied to **all 27 HTML pages** via a standard, idempotent `<head>` block:
 | **robots.txt** | Allows all, points to the sitemap. |
 | **sitemap.xml** | 12 canonical URLs (homepage, About, Work, the case studies), priorities + lastmod. |
 | **`robots` meta** | `index, follow, max-image-preview:large` on real pages; `noindex, follow` on embedded prototypes (`*-prototype`, `*-gims*`, `fintech-walkthrough`) so thin/duplicate demos don't dilute the site. |
-| **Analytics (GA4)** | `analytics.js` — privacy-conscious loader (`anonymize_ip`, honors Do-Not-Track). **Self-disabled until you add your Measurement ID**, so nothing ships broken. |
+| **Analytics (GA4)** | `scripts/analytics.js` — privacy-conscious loader (`anonymize_ip`, honors Do-Not-Track). **Self-disabled until you add your Measurement ID**, so nothing ships broken. |
 | **PWA / icons** | `site.webmanifest`, `theme-color`, icon link. |
 
 Already strong (kept): fast Core-Web-Vitals (the idle-stop/perf work), `lang="en"`,
@@ -52,7 +52,7 @@ designer", "defense AI product designer" are winnable; "product designer" alone 
 
 ## 3. Manual next steps (only you can do these)
 
-1. **Analytics: done** — GA4 property live (`G-W823MTBRNM` in [`analytics.js`](analytics.js)),
+1. **Analytics: done** — GA4 property live (`G-W823MTBRNM` in [`analytics.js`](scripts/analytics.js)),
    consent-gated behind the cookie banner. Next: link the property to Search Console (GA Admin → Product links).
 2. **Google Search Console** (search.google.com/search-console) — add `robertbabiarz.com`, verify
    (DNS TXT or the GA tag), **submit `https://robertbabiarz.com/sitemap.xml`**. Repeat at **Bing
