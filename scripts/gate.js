@@ -37,7 +37,13 @@
     'html.rb-cursor-on #rb-gate,html.rb-cursor-on #rb-gate *{cursor:auto!important}' +
     'html.rb-cursor-on #rb-gate input{cursor:text!important}' +
     'html.rb-cursor-on #rb-gate button{cursor:pointer!important}' +
-    '#rb-gate form{margin:auto;width:100%;max-width:320px;display:flex;flex-direction:column;gap:8px}' +
+    '#rb-gate form{margin:auto;width:100%;max-width:380px;display:flex;flex-direction:column;gap:8px}' +
+    // Self-intro above the form: who you're signing in for, in the site's own
+    // display/mono/voice tiers. Sized in relative units so it survives small screens.
+    '#rb-gate .rb-intro{margin:0 0 20px}' +
+    '#rb-gate .rb-intro-kicker{margin:0 0 10px;font:600 11px/1.4 "JetBrains Mono","SF Mono",ui-monospace,monospace;letter-spacing:0.14em;text-transform:uppercase;color:var(--ac2,#7dd3c0)}' +
+    '#rb-gate .rb-intro-name{margin:0 0 8px;font:600 26px/1.2 "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-0.02em;color:inherit}' +
+    '#rb-gate .rb-intro-bio{margin:0;font-size:14px;line-height:1.55;color:var(--fg2,#8593a8)}' +
     '#rb-gate h1{margin:0 0 16px;font:600 24px/1.25 inherit;font-family:inherit;color:inherit}' +
     '#rb-gate label{font-size:14px}' +
     '#rb-gate input{min-height:44px;padding:8px 12px;margin-bottom:8px;border-radius:8px;font:inherit;' +
@@ -45,7 +51,8 @@
     '#rb-gate button{min-height:44px;border:0;border-radius:8px;font:600 16px inherit;font-family:inherit;' +
       'background:var(--ac2,#5eead4);color:var(--bg,#070b12)}' +
     '#rb-gate :focus-visible{outline:2px solid var(--ac2,#5eead4);outline-offset:2px}' +
-    '#rb-gate p{margin:8px 0 0;min-height:24px;font-size:14px}';
+    '#rb-gate p{margin:8px 0 0;font-size:14px}' +
+    '#rb-gate .rb-intro + h1{margin-top:24px}';
   var gate = document.createElement('div');
   gate.id = 'rb-gate';
   gate.setAttribute('role', 'dialog');
@@ -53,6 +60,11 @@
   gate.setAttribute('aria-labelledby', 'rb-gate-title');
   gate.innerHTML =
     '<form novalidate>' +
+      '<div class="rb-intro">' +
+        '<p class="rb-intro-kicker">Private portfolio</p>' +
+        '<p class="rb-intro-name">Robert Babiarz</p>' +
+        '<p class="rb-intro-bio">Senior product designer &amp; UX leader — a decade of high-consequence work across enterprise SaaS, connected lighting, and fintech. Sign in to explore the case studies.</p>' +
+      '</div>' +
       '<h1 id="rb-gate-title">Sign in to view this portfolio</h1>' +
       '<label for="rb-pass">Password</label>' +
       '<input id="rb-pass" name="password" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false">' +
